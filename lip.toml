@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/RealBatu20/ForceSleepMonstersNearby-LL-Mod"
+version = "1.4.0"
+
+[info]
+name = "Force Sleep Monsters Nearby"
+description = "Sleep with nearby monsters in offline single-player Minecraft Bedrock worlds on LeviLauncher Android."
+tags = ["utility", "gameplay"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/ForceSleepMonstersNearby_1.4.0.mcmod"]
